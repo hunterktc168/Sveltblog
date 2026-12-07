@@ -1,0 +1,4 @@
+project_id = "the-new-machine"
+
+[functions.stress-test]
+verify_jwt = false
